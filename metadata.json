@@ -1,0 +1,6 @@
+{
+  "name": "Campaña 2027",
+  "description": "Juego de estrategia por turnos en un mapa de campaña mundial minimalista inspirado en 2027. Elige entre 9 potencias, gestiona minerales, petróleo y dinero, y conquista el mundo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+:root {
+  --ocean-deep: #aeb7c2;
+  --ocean-mid: #b8c0ca;
+  --ocean-edge: #c4cbd4;
+  --surface-chrome: #0d1621;
+  --surface-panel: #13202f;
+  --surface-card: #182738;
+  --surface-hover: #21344a;
+  --border-subtle: #24364a;
+  --border-strong: #354e6b;
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #cbd5e1;
+  --ink-muted: #94a3b8;
+  --accent-primary: #2563eb;
+  --accent-primary-hover: #3b82f6;
+  --accent-danger: #dc2626;
+  --accent-danger-hover: #ef4444;
+  --accent-money: #fbbf24;
+  --accent-mineral: #e2e8f0;
+  --accent-oil: #38bdf8;
+  --accent-success: #4ade80;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--surface-chrome);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+
+.font-display {
+  font-family: "Barlow Condensed", system-ui, sans-serif;
+}
+
+.font-mono-num {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-chrome);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c435c;
+  border-radius: 3px;
+}
+
+@keyframes popFade {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  85% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.animate-pop-fade {
+  animation: popFade 2.1s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop-fade {
+    animation: none;
+  }
+}
+
+/* Dark tactical range slider */
+input[type="range"].tactical-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #25384d;
+  outline: none;
+}
+
+input[type="range"].tactical-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: 2px solid #38bdf8;
+  cursor: pointer;
+}
+
+input[type="range"].tactical-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: 2px solid #38bdf8;
+  cursor: pointer;
+}
